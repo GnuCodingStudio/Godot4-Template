@@ -3,7 +3,6 @@
 [ext_resource type="Theme" uid="uid://cwahu64hfgl1x" path="res://resources/theme/MenuTheme.tres" id="1_tjl38"]
 [ext_resource type="Script" uid="uid://yefsxlq6n6ht" path="res://scenes/menus/main/MainMenu.gd" id="2_jmfhq"]
 [ext_resource type="Material" uid="uid://dygopb8fee5xt" path="res://scenes/menus/MenuBackground.tres" id="3_ko0o6"]
-[ext_resource type="PackedScene" uid="uid://wdqk4jv113lg" path="res://components/uicontrols/UIContols.tscn" id="3_m362a"]
 [ext_resource type="PackedScene" uid="uid://bpk0axlikarbm" path="res://scenes/menus/ConfirmDialog.tscn" id="3_pus6v"]
 [ext_resource type="Script" uid="uid://cruqxcxvexbvk" path="res://scenes/menus/main/Menu.gd" id="5_5nfro"]
 [ext_resource type="PackedScene" uid="uid://b1jimh7w0a3n7" path="res://scenes/console/GameConsole.tscn" id="5_ljn2o"]
@@ -33,8 +32,6 @@ size_flags_vertical = 3
 theme = ExtResource("1_tjl38")
 script = ExtResource("2_jmfhq")
 metadata/_edit_use_anchors_ = true
-
-[node name="UiContols" parent="." unique_id=1761113508 instance=ExtResource("3_m362a")]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=634123347]
 material = ExtResource("3_ko0o6")

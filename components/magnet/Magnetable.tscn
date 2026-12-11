@@ -1,6 +1,6 @@
-[gd_scene load_steps=2 format=3 uid="uid://bjvrhwhkgvkpf"]
+[gd_scene format=3 uid="uid://bjvrhwhkgvkpf"]
 
 [ext_resource type="Script" uid="uid://cbcec1pf7s8dn" path="res://components/magnet/Magnetable.gd" id="1_ox1gr"]
 
-[node name="Magnetable" type="Node"]
+[node name="Magnetable" type="Node" unique_id=1012422222]
 script = ExtResource("1_ox1gr")

@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://dxp5b65my5u45"]
 
 [ext_resource type="Script" uid="uid://yqoug3ej4sl4" path="res://scenes/menus/settings/SettingsMenu.gd" id="1_pk8vq"]
-[ext_resource type="PackedScene" uid="uid://wdqk4jv113lg" path="res://components/uicontrols/UIContols.tscn" id="2_s14qa"]
 [ext_resource type="Material" uid="uid://dygopb8fee5xt" path="res://scenes/menus/MenuBackground.tres" id="3_smtfq"]
 
 [node name="Settings" type="Control" unique_id=1099944851]
@@ -12,8 +11,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_pk8vq")
-
-[node name="UiContols" parent="." unique_id=2105143255 instance=ExtResource("2_s14qa")]
 
 [node name="Background" type="ColorRect" parent="." unique_id=522801394]
 material = ExtResource("3_smtfq")

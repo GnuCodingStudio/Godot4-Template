@@ -1,4 +1,4 @@
-[gd_scene load_steps=22 format=3 uid="uid://bsfyypyhwfbs5"]
+[gd_scene format=3 uid="uid://bsfyypyhwfbs5"]
 
 [ext_resource type="PackedScene" uid="uid://du0c1yciw8ul6" path="res://objects/actors/Actor.tscn" id="1_wrkhm"]
 [ext_resource type="Script" uid="uid://cagmewpk21m75" path="res://objects/actors/player/Player.gd" id="2_bhjnv"]
@@ -74,7 +74,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_7h83o")
 }],
-"loop": false,
+"loop": 0,
 "name": &"IdleDown",
 "speed": 5.0
 }, {
@@ -82,7 +82,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_loqxs")
 }],
-"loop": false,
+"loop": 0,
 "name": &"IdleLeft",
 "speed": 5.0
 }, {
@@ -90,7 +90,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_hx8mj")
 }],
-"loop": false,
+"loop": 0,
 "name": &"IdleRight",
 "speed": 5.0
 }, {
@@ -98,7 +98,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_1wbil")
 }],
-"loop": false,
+"loop": 0,
 "name": &"IdleUp",
 "speed": 5.0
 }, {
@@ -112,7 +112,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_y8iit")
 }],
-"loop": true,
+"loop": 1,
 "name": &"MoveDown",
 "speed": 5.0
 }, {
@@ -126,7 +126,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_iby0t")
 }],
-"loop": true,
+"loop": 1,
 "name": &"MoveLeft",
 "speed": 5.0
 }, {
@@ -140,7 +140,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_vqr00")
 }],
-"loop": true,
+"loop": 1,
 "name": &"MoveRight",
 "speed": 5.0
 }, {
@@ -154,7 +154,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_xty83")
 }],
-"loop": true,
+"loop": 1,
 "name": &"MoveUp",
 "speed": 5.0
 }]
@@ -162,15 +162,15 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pm4dl"]
 size = Vector2(28, 28)
 
-[node name="Player" instance=ExtResource("1_wrkhm")]
+[node name="Player" unique_id=241715739 instance=ExtResource("1_wrkhm")]
 script = ExtResource("2_bhjnv")
 
-[node name="AnimatedSprite" parent="." index="0"]
+[node name="AnimatedSprite" parent="." index="0" unique_id=1143804788]
 unique_name_in_owner = true
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_67jtf")
 animation = &"IdleLeft"
 
-[node name="CollisionShape" parent="." index="1"]
+[node name="CollisionShape" parent="." index="1" unique_id=1967320538]
 unique_name_in_owner = true
 shape = SubResource("RectangleShape2D_pm4dl")

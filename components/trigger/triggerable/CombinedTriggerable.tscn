@@ -1,7 +1,3 @@
-[gd_scene load_steps=2 format=3 uid="uid://cuj170821rlq3"]
+[gd_scene format=3 uid="uid://cuj170821rlq3"]
 
-[sub_resource type="Resource" id="Resource_qlecp"]
-metadata/__load_path__ = "res://components/triggerable/CombinedTriggerable.gd"
-
-[node name="CombinedTriggerable" type="Node2D"]
-script = SubResource("Resource_qlecp")
+[node name="CombinedTriggerable" type="Node2D" unique_id=272360741]

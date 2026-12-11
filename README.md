@@ -2,7 +2,7 @@
   <br/><br/>
   <!-- <img src="./path/to/icon.png" width="215" /> -->
   <br/><br/>
-  
+
   # Game Name
 
 ![GitHub release](https://img.shields.io/github/v/release/{user-name}/{repository-name}?include_prereleases)
@@ -40,7 +40,7 @@ When forking this template you should:
 
 ## Tech & Tools
 
-- Godot 4.7
+- Godot 4.8
 - Gimp
 - ...
 

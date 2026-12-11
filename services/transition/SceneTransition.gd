@@ -10,7 +10,7 @@ func _process(_delta: float) -> void:
 	if currently_loading_scene.is_empty():
 		set_process(false)
 		return
-	
+
 	_handle_loading_progress()
 
 #region logic
@@ -27,7 +27,7 @@ func change_scene(scene_path: String, block: Callable = func() -> void: pass) ->
 func _handle_loading_progress() -> void:
 	var progress := []
 	var status := ResourceLoader.load_threaded_get_status(currently_loading_scene, progress)
-	
+
 	match status:
 		ResourceLoader.THREAD_LOAD_IN_PROGRESS:
 			progress_bar.value = 100 * progress[0]
@@ -43,6 +43,6 @@ func _handle_loading_progress() -> void:
 			push_error("Failed to load scene: %s" %currently_loading_scene)
 			currently_loading_scene = ""
 			animation_player.play("fade_in")
-			
+
 
 #endregion logic

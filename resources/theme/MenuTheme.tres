@@ -1,5 +1,8 @@
 [gd_resource type="Theme" format=3 uid="uid://cwahu64hfgl1x"]
 
+[ext_resource type="AudioStream" uid="uid://caw3n7adtr5de" path="res://assets/audio/UI_Hover.wav" id="1_2q12h"]
+[ext_resource type="AudioStream" uid="uid://cx75po0mlmwyi" path="res://assets/audio/UI_Click.wav" id="2_sx08s"]
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_axijr"]
 content_margin_left = 30.0
 content_margin_top = 2.0
@@ -115,12 +118,18 @@ BigTitle/constants/shadow_offset_y = 5
 BigTitle/constants/shadow_outline_size = 10
 BigTitle/font_sizes/font_size = 100
 Button/font_sizes/font_size = 50
+Button/sounds/hover_sound = ExtResource("1_2q12h")
+Button/sounds/pressed_sound = ExtResource("2_sx08s")
 Button/styles/disabled = SubResource("StyleBoxFlat_axijr")
 Button/styles/focus = SubResource("StyleBoxFlat_x0ubr")
 Button/styles/hover = SubResource("StyleBoxFlat_efog0")
 Button/styles/normal = SubResource("StyleBoxFlat_inqva")
 Button/styles/pressed = SubResource("StyleBoxFlat_bn2ea")
+HSlider/sounds/drag_ended_sound = ExtResource("1_2q12h")
+HSlider/sounds/drag_started_sound = ExtResource("1_2q12h")
 ProgressBar/styles/background = SubResource("StyleBoxFlat_0tfsi")
 ProgressBar/styles/fill = SubResource("StyleBoxFlat_jf51d")
 SubTitle/base_type = &"Label"
 SubTitle/font_sizes/font_size = 50
+VSlider/sounds/drag_ended_sound = ExtResource("1_2q12h")
+VSlider/sounds/drag_started_sound = ExtResource("1_2q12h")
